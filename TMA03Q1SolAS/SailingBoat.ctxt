@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=SailingBoat
+comment0.text=\r\n\ A\ sailing\ boat\ that\ can\ be\ manipulated\ and\ drawn\ on\ a\ canvas.\r\n\r\n\ @author\ (Andriele\ Sales)\r\n\ @version\ (04/05/2026)\r\n
+comment1.params=xPosition\ yPosition\ height\ width
+comment1.target=SailingBoat(int,\ int,\ int,\ int)
+comment1.text=\r\n\ Create\ a\ new\ sailing\ boat\ at\ default\ position\ with\ default\ mast\ dimensions.\r\n\ \r\n\ Q1C(i)\r\n
+comment2.params=
+comment2.target=java.lang.String\ toString()
+comment2.text=\r\n\ Return\ a\ string\ describing\ this\ object,\ including\ information\r\n\ from\ its\ superclass,\ Boat.\r\n\r\nQ1c\ (ii)\r\n
+comment3.params=
+comment3.target=void\ draw()
+comment3.text=\r\n\ Draws\ an\ image\ of\ the\ sailing\ boat\ on\ the\ canvas\r\n\ \r\n\ Q1c\ (iii)\r\n
+numComments=4
